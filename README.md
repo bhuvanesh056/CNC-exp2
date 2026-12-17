@@ -1,4 +1,4 @@
-# EXPT.NO-3 B-IMPLEMENTATION-OF-DISTANCE-VECTOR-ROUTING-PROTOCOL-RIP
+# EXPT.NO-2 B-IMPLEMENTATION-OF-DISTANCE-VECTOR-ROUTING-PROTOCOL-RIP
 # AIM:
 
 To connect computers in multiple networks using Distance Vector Routing Protocol and to verify the connectivity between computers.
@@ -98,7 +98,7 @@ Thus the computers in multiple networks using Distance Vector Routing have been 
 
 
 
-# EXPT NO.3 A IMPLEMENTATION OF LINK STATE ROUTING PROTOCOL OSPF
+# EXPT NO.2 A IMPLEMENTATION OF LINK STATE ROUTING PROTOCOL OSPF
 # AIM
 
 To connect computers in multiple networks using Open Shortest Path First Routing Protocol and to verify the connectivity between computers.
