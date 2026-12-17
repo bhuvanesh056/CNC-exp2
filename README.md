@@ -13,7 +13,8 @@ To connect computers in multiple networks using Distance Vector Routing Protocol
 
 
 # NETWORK DIAGRAM:
-<img width="1600" height="1026" alt="WhatsApp Image 2026-12-09 at 11 05 25 AM" src="https://github.com/user-attachments/assets/31991e88-698b-4523-b877-58e5815a32f7" />
+<img width="934" height="591" alt="d30e61e8-74dd-420b-b348-933add04fc58" src="https://github.com/user-attachments/assets/20a26f2d-9d7e-4a26-a699-424199af6fc9" />
+
 
 
 # PROCEDURE:
@@ -84,7 +85,8 @@ You can also check connectivity between the PCs on different networks to ensure 
 •	Similarly, you can ping between other PCs (e.g., from PC2 to PC5) to verify network connective
  
 # OUTPUT
-<img width="1600" height="965" alt="WhatsApp Image 2026-12-09 at 11 08 51 AM" src="https://github.com/user-attachments/assets/fb21b052-de31-4315-94f0-fd87b599acc0" />
+<img width="1884" height="4080" alt="433b3117-8c60-492a-81f0-6b4d5e43389e" src="https://github.com/user-attachments/assets/fa15311a-7ef0-4bf7-a6d8-aa5426dcaa83" />
+
 
 
 
@@ -108,8 +110,8 @@ To connect computers in multiple networks using Open Shortest Path First Routing
 <img width="915" height="225" alt="image" src="https://github.com/user-attachments/assets/b75a6823-da74-4045-aa52-2308cbed1819" />
 
 # NETWORK DIAGRAM
+<img width="4080" height="1884" alt="16f7a316-c92c-49e4-a877-8f80ba036b11" src="https://github.com/user-attachments/assets/44da2951-6f05-471a-af64-52e481ed43db" />
 
-<img width="1600" height="1026" alt="WhatsApp Image 2026-12-09 at 11 05 25 AM" src="https://github.com/user-attachments/assets/5e13b6be-5cfc-4009-af96-b457594cab7d" />
 
 # PROCEDURE
 STEP 1: Open a Packet Tracer Software.
@@ -123,7 +125,7 @@ STEP 10: Verify the connectivity between PC Terminals in different networks usin
 STEP 11: Check the routing table in Delhi router and Chennai router using show ip route command
 
 # OUTPUT
-<img width="1600" height="1158" alt="WhatsApp Image 2026-12-09 at 11 05 10 AM" src="https://github.com/user-attachments/assets/1cecc896-ad05-4f74-b06a-5175baffa969" />
+<img width="1176" height="1600" alt="30a380a3-641d-410b-8fe5-8dbadb085477" src="https://github.com/user-attachments/assets/b93251c1-bdca-453a-a255-56a1c0519614" />
 
 
 
